@@ -1,16 +1,16 @@
 {
-  "version": "4.0.4",
-  "buildId": "4.0.4+20261226-2157",
-  "builtAt": "2026-12-26T13:58:27.031Z",
-  "fileName": "EVE-NG Lab Exam Setup 4.0.4.exe",
-  "size": 92884632,
-  "sha512": "3563731d110599185120c2666cdb80172e2b848ef125aa85e08650e1fb1f250579cd47eedccb74cc06ea8e24577d00d4b830777d7af76a3d9434506a3b2b962c",
-  "notes": "**变更**\n- 批量开机、关机与 Wipe 的结果提示按 EVE 实时节点状态更新，显示已运行 / 尚未停止台数与节点名，直到全部收敛或超时。\n- 部分节点指令失败时列出失败节点与原因，已受理节点继续跟踪至完成或超时。\n\n**兼容性**\n- 节点操作行为与数据格式不变。",
+  "version": "4.0.5",
+  "buildId": "4.0.5+20261226-2203",
+  "builtAt": "2026-12-26T14:05:05.765Z",
+  "fileName": "EVE-NG Lab Exam Setup 4.0.5.exe",
+  "size": 92881936,
+  "sha512": "34d9756674c0c7aa905f8eacc44fb1eba7f807bba4cc17b50a5bbe7a442df024b694f59fb1982850b4631839adee6720f0f4028dff3fa8669163e4515a3431c9",
+  "notes": "**变更**\n- 清理英文词典中不再使用的节点开机等待旧文案，与状态反馈文案保持一致。\n\n**兼容性**\n- 功能与数据格式不变。",
   "web": {
-    "fileName": "EVE-NG-Lab-Exam-Web-4.0.4+20261226-2157.zip",
-    "size": 15065430,
-    "sha512": "176117b9dac88f4383cc2890e16a1f6f63da393a422f13de1b7692eb214e1a2ca41ec30649f52783fda1c6495a8c377be8a0c8b3b399b1e24202379f157c751f"
+    "fileName": "EVE-NG-Lab-Exam-Web-4.0.5+20261226-2203.zip",
+    "size": 15065306,
+    "sha512": "c0cf88ffd46620a38ed595ac3f392a23fe5dd657ea750efec7ae51d1eb8e0f74befce0a5073fb8923e31d80d24854bc0b8ac287e288f19e3eecacefe01825f78"
   },
   "keyId": "caigou-2026-12",
-  "signature": "JmRDZXe5h5yuRDARprv2EYo+aGEdSSDRzAhJQ2dzFal4xI1VkxPI25WftcCY2QJnYPrAY6ZmBJW2AzXB5WorAA=="
+  "signature": "T7N5W4HSQN1OfFNF+5tfcwtbQAZwhnwA7IOnx9gpXaulVh6Bxs23yRJYxvJp8DwR7Ca68VOQkB6Fg9cnzZT9BA=="
 }
