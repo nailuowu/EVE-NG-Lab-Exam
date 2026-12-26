@@ -1,16 +1,16 @@
 {
-  "version": "4.0.3",
-  "buildId": "4.0.3+20261226-2138",
-  "builtAt": "2026-12-26T13:40:21.529Z",
-  "fileName": "EVE-NG Lab Exam Setup 4.0.3.exe",
-  "size": 92887019,
-  "sha512": "b962a4dfc60627c85075b43f86d14d89a102a9f56d588fb7442bbf7dcfc475fa1efef7a9467e1521cec46c085db3a7224bfcae06723e2b7b888e9d7418259a2d",
-  "notes": "**变更**\n- 管理端「连接与实验室」的节点操作结果提示独立成行完整显示，不再截断。\n- 批量关机与 Wipe 完成后的提示改为完成时态，与节点实际状态一致。\n\n**兼容性**\n- 节点操作行为与数据格式不变。",
+  "version": "4.0.4",
+  "buildId": "4.0.4+20261226-2157",
+  "builtAt": "2026-12-26T13:58:27.031Z",
+  "fileName": "EVE-NG Lab Exam Setup 4.0.4.exe",
+  "size": 92884632,
+  "sha512": "3563731d110599185120c2666cdb80172e2b848ef125aa85e08650e1fb1f250579cd47eedccb74cc06ea8e24577d00d4b830777d7af76a3d9434506a3b2b962c",
+  "notes": "**变更**\n- 批量开机、关机与 Wipe 的结果提示按 EVE 实时节点状态更新，显示已运行 / 尚未停止台数与节点名，直到全部收敛或超时。\n- 部分节点指令失败时列出失败节点与原因，已受理节点继续跟踪至完成或超时。\n\n**兼容性**\n- 节点操作行为与数据格式不变。",
   "web": {
-    "fileName": "EVE-NG-Lab-Exam-Web-4.0.3+20261226-2138.zip",
-    "size": 15064523,
-    "sha512": "00b0b53fdc59e4c2c406a81761ec55d2a494c3e1df80f42043f7f48ef20a7a6b6be858331ebfee26cce9d0d76adf1af00b14e357102c38a2faf2eb499633ae45"
+    "fileName": "EVE-NG-Lab-Exam-Web-4.0.4+20261226-2157.zip",
+    "size": 15065430,
+    "sha512": "176117b9dac88f4383cc2890e16a1f6f63da393a422f13de1b7692eb214e1a2ca41ec30649f52783fda1c6495a8c377be8a0c8b3b399b1e24202379f157c751f"
   },
   "keyId": "caigou-2026-12",
-  "signature": "BnpjPebQ7yY364Pk3USwfX6NChaEoHNT+R6Vn2UK59FCcBYJc+DLIhNYe8NsJEfag8DPZOY2+4WzkGSmk4MaDA=="
+  "signature": "JmRDZXe5h5yuRDARprv2EYo+aGEdSSDRzAhJQ2dzFal4xI1VkxPI25WftcCY2QJnYPrAY6ZmBJW2AzXB5WorAA=="
 }
